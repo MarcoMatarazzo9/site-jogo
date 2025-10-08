@@ -51,9 +51,10 @@ body {
 
 .btn2 {
   border-color: rgb(32, 138, 6);
-  margin: 20px;
-  padding: 25px;
-  border-radius: 25px;
+  margin: 30px;
+  padding: 16px;
+  width: 230px;
+  border-radius: 15px;
   padding-left: 25px;
   cursor: pointer;
   background-color: rgb(27, 255, 73);
@@ -65,18 +66,35 @@ body {
 }
 
 .div2 {
-  height: 100dvh;
+  height: auto;
+  justify-content: center;
+  display: flex;
+  align-items: center;
 }
 
 .text2 {
   color: rgb(255, 255, 255);
-border-radius: 25px;
-background-color: rgb(62, 62, 62);
-font-size: large;
-padding-bottom: 10px;
-padding-left: 25px;
-margin-bottom: 20px;
+  border-radius: 25px;
+  background-color: rgb(46, 45, 45);
+  margin-bottom: 80px;
+  border-color: rgb(2, 255, 74);
+  align-items: center;
+  display: flex;
+  width: 65dvw;
 }
-.mine{
-  margin-left: 230px;
+
+.text2 p {
+  font-size: large;
+  margin: 20px;
+}
+
+.mine {
+  border-radius: 10px;
+}
+
+.container-imagem {
+  margin-bottom: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
